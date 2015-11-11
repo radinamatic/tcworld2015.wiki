@@ -1,14 +1,5 @@
-Welcome to the tcworld2015 wiki!
+# Beyond the Checklists: Demystifying Accessibility Testing and Implementation
 
-Getting ready for tcworld 2015!
+## Resources for the workshop  [http://radinamatic.github.io/tcworld2015/](http://radinamatic.github.io/tcworld2015/)
 
-#### Colorable 
-##### Matrix demo
-http://jxnblk.com/colorable/demos/matrix/  
-##### Text demo
-http://jxnblk.com/colorable/demos/text/
-
-#### COLORS - A nicer color palette for the web
-http://clrs.cc/
-##### A11Y Stats
-http://clrs.cc/a11y/
+##### If you have comments or questions regarding the tutorial, or you want to propose a specific a11y testing topic, point or issue, please [contact me by email](radina.matic@gmail.com), and I'll do my best to cover it during the workshop.
